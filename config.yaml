@@ -1,0 +1,38 @@
+baseURL: "https://www.data2clouds.com/"
+languageCode: "en-us"
+title: "Data2Clouds"
+theme: "PaperMod"
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: projects
+      name: Projects
+      url: /projects/
+      weight: 20
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 30
+
+params:
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowCodeCopyButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowToc: true
+  ShowWordCount: true
+  homeInfoParams:
+    Title: "Data, Cloud, and Engineering"
+    Content: "Personal blog on cloud architecture, data systems, and practical engineering."
+
+socialIcons:
+  - name: github
+     url: "https://github.com/mars-zhangcong"
+   - name: linkedin
+     url: "https://www.linkedin.com/in/mars-zhang-a9013154x/"
